@@ -34,6 +34,13 @@ export function empty(
     });
 }
 
+/** Create a tensor with uninitialized elements */
+export function empty_like(
+    { shape, dtype, device }: Tensor
+): Tensor {
+    return empty(shape, dtype, device);
+}
+
 /** Create a tensor with all elements set to 1 */
 export function ones(
     shape: Shapeish,
@@ -54,4 +61,11 @@ export function zeros(
     return initTensor(shape, dtype, device, (array) => {
         array.fill(0);
     });
+}
+
+/** Create a tensor with uninitialized elements */
+export function zeros_like(
+    { shape, dtype, device }: Tensor
+): Tensor {
+    return zeros(shape, dtype, device);
 }
