@@ -292,7 +292,7 @@ export function flatDataToArray(data: ATypedArray, shape: Shape, strides: Stride
         return [data[0]];
     }
     if (rank == 1 && strides[0] == 1) {
-        return Array.from(data);
+        return Array.from(data.subarray(0, shape[0]));
     }
 
     const index: number[] = [];
