@@ -1,6 +1,6 @@
 {
   "name": "webgpu-torch-f16",
-  "version": "0.4.2",
+  "version": "0.4.3",
   "description": "Tensor computation and autograd with WebGPU acceleration",
   "browser": "index.js",
   "scripts": {
